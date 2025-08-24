@@ -26,7 +26,7 @@ public class GameController {
     }
 
     @GetMapping(value = "/{id}")
-    public List<Game> findAll(@PathVariable Long id){
+    public GameDto findAll(@PathVariable Long id){
         GameDto result = gameService.findById(id);
         return result;
     }
