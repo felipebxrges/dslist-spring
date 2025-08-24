@@ -2,8 +2,8 @@ package com.devsuperior.dslist.projections;
 
 public interface GameMinProjection {
     Long getId();
-    String getTile();
-    Integer getYear();
+    String getTitle();
+    Integer getGameYear();
     String getImgUrl();
     String getShortDescription();
     Integer getPosition();
