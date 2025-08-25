@@ -44,4 +44,10 @@ public class GameListService {
             gameListRepository.updateBelongingPosition(listId, list.get(i).getId(), i);
         }
     }
+
+    @Transactional(readOnly = true)
+    public GameListDto findById(Long id) {
+        GameList entity = gameListRepository.findById(id).get();
+        return new GameListDto(entity);
+    }
 }

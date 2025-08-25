@@ -37,4 +37,10 @@ public class GameListController {
     public void move(@PathVariable Long listId, @RequestBody ReplacementDto body){
         gameListService.move(listId, body.getSourceIndex(), body.getDestinationIndex());
     }
+
+    @GetMapping(value = "/{id}")
+    public GameListDto findById(@PathVariable Long id) {
+        GameListDto result = gameListService.findById(id);
+        return result;
+    }
 }
